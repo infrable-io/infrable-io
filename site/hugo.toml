@@ -84,18 +84,18 @@ pageRef = '/services'
 weight = 30
 
 [[menus.main]]
+name = 'Blog'
+pageRef = '/blog'
+weight = 40
+
+[[menus.main]]
 name = 'Team'
 pageRef = '/team'
-weight = 40
+weight = 50
 
 [[menus.main]]
 name = 'About'
 pageRef = '/about'
-weight = 50
-
-[[menus.main]]
-name = 'Blog'
-pageRef = '/blog'
 weight = 60
 
 [[menus.main]]

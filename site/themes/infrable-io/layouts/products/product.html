@@ -1,0 +1,35 @@
+{{ define "main" }}
+<div class="container pb-6 pt-6 pt-md-10 pb-md-10">
+  <div class="row justify-content-start">
+    <div class="col-12 col-md-9">
+      <div class="products products-single">
+        <h1 class="title">{{ .Title }}</h1>
+        <div class="content">{{ .Content }}</div>
+      </div>
+    </div>
+    <div class="col-12 col-md-3">
+      <!-- Documentation Sidebar -->
+      <div class="docs-sidebar">
+        <h4>Documentation</h4>
+        <ul class="list-unstyled">
+          {{ $currentPage := . }}
+          {{ $currentSection := .CurrentSection }}
+          {{ $productName := $currentSection.Title | urlize }}
+          {{ $docsPath := printf "products/%s/docs" $productName }}
+          {{ $docsSection := .Site.GetPage $docsPath }}
+          {{ with $docsSection }}
+            {{ range .Pages }}
+              <li>
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              </li>
+            {{ end }}
+          {{ else }}
+            <li><em>No documentation available</em></li>
+          {{ end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}
+

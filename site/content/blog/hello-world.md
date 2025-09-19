@@ -5,11 +5,10 @@ description =  'Hello, World! We are Infrable!'
 author = 'Nickolas Kraus'
 featured = true
 draft = false
-weight = 1
 +++
 
 <p style="text-align: center;">
-  <img src="../img/hello-world/cover.png"/>
+  <img src="/images/blog/hello-world/cover.png"/>
 </p>
 
 Hello, World! We are Infrable!
@@ -19,5 +18,5 @@ After a month of work, Infrable.io is now live!
 Though still in its infancy, we hope to build our platform by providing quality content about the world of cloud technologies.
 
 <p style="text-align: center;">
-  <img src="../img/hello-world/img-0.png" style="width: 50px;"/>
+  <img src="/images/blog/hello-world/img-0.png" style="width: 50px;"/>
 </p>

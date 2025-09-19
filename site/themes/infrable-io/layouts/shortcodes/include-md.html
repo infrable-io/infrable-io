@@ -2,6 +2,7 @@
 Read the contents of a Markdown file.
 
 Removes the first line of the Markdown file if it starts with '#'.
+Removes '.md' extension from all internal links.
 
 @context {string} path Path to the file.
 
@@ -14,4 +15,13 @@ Removes the first line of the Markdown file if it starts with '#'.
 {{ if hasPrefix $firstLine "#" }}
     {{ $content = delimit (after 1 $lines) "\n" }}
 {{ end }}
+
+{{/* Find all markdown links and remove .md extension */}}
+{{ $mdLinks := findRE "\\]\\([^\\)]+\\.md[\\#\\?]?[^\\)]*\\)" $content }}
+{{ range $mdLinks }}
+    {{ $original := . }}
+    {{ $fixed := replaceRE "\\.md([\\#\\?]?)" "$1" $original }}
+    {{ $content = replace $content $original $fixed }}
+{{ end }}
+
 {{ $content | markdownify }}

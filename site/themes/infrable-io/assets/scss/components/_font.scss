@@ -58,3 +58,15 @@ ol {
     margin: 0;
   }
 }
+
+// Use gruvbox background and foreground.
+pre {
+  color: $secondary;
+  background-color: $primary;
+  font-size: 14px;
+  padding: 0.75rem;
+}
+
+blockquote {
+  background-color: $secondary;
+}

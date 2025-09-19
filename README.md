@@ -45,3 +45,16 @@ terraform apply
 ```bash
 ./publish
 ```
+
+Rename to infrable-io-site.
+
+Exposing Cost Allocation Metrics with Kubecost Exporter
+Kubernetes, The Easy Way
+Proxying Millions of Requests with Squid
+Self-hosting GitHub Actions Runners
+GitHub Actions Caching without Limits
+Security Scanning in GitHub Actions
+Production-Ready Generative AI
+Building a Generative AI-powered Slack Assistant
+Syncing Secrets From Vault to GitHub Actions
+Creating a Static Website in Ten Minutes

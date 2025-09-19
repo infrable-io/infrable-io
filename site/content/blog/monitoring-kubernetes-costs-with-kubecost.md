@@ -5,11 +5,10 @@ description = 'How to monitor and reduce Kubernetes spend with Kubecost.'
 author = 'Nickolas Kraus'
 featured = true
 draft = false
-weight = 1
 +++
 
 <p style="text-align: center;">
-  <img src="../img/monitoring-kubernetes-costs-with-kubecost/cover.png"/>
+  <img src="/images/blog/monitoring-kubernetes-costs-with-kubecost/cover.png"/>
 </p>
 
 Do you know how much your Kubernetes workloads cost? If you answered "No", do not be dismayed. Based on a [2021 CNCF survey](https://www.cncf.io/wp-content/uploads/2021/06/FINOPS_Kubernetes_Report.pdf), 44% of respondents rely on monthly estimates, while 24% do not monitor Kubernetes spending at all. This, combined with the fact that 68% of respondents reported their Kubernetes-related costs had grown in the past year, has exposed a need for better cost monitoring of applications running on Kubernetes.
@@ -52,7 +51,7 @@ The cost of an individual asset is the summation of its Resource Allocation Cost
 **NOTE**: Resource Allocation Costs and Resource Usage Costs are summed for all assets when calculating Total Cluster Costs.
 
 <p style="text-align: center;">
-  <img src="../img/monitoring-kubernetes-costs-with-kubecost/img-0.png"/>
+  <img src="/images/blog/monitoring-kubernetes-costs-with-kubecost/img-0.png"/>
 </p>
 
 From here, we differentiate between Workload Costs and Cluster Idle Costs:
@@ -64,7 +63,7 @@ From here, we differentiate between Workload Costs and Cluster Idle Costs:
 | :-----------------: | :-: | :------------: | :-: | :----------------: | :-: | :--------------------: |
 
 <p style="text-align: center;">
-  <img src="../img/monitoring-kubernetes-costs-with-kubecost/img-1.png"/>
+  <img src="/images/blog/monitoring-kubernetes-costs-with-kubecost/img-1.png"/>
 </p>
 
 **NOTE**: Workload Costs is equal to the summation of Resource Allocation Costs minus Cluster Idle Costs plus Resource Usage Costs. This allows for the disambiguation between the cost of workloads and the cost of provisioned infrastructure.
@@ -78,7 +77,7 @@ Likewise, Cluster Idle Costs can be calculated as:
 | :----------------: | :-: | :-----------------: | :-: | :------------: |
 
 <p style="text-align: center;">
-  <img src="../img/monitoring-kubernetes-costs-with-kubecost/img-2.png"/>
+  <img src="/images/blog/monitoring-kubernetes-costs-with-kubecost/img-2.png"/>
 </p>
 
 Not only does this provide a means for directly calculating the cost of a Kubernetes workload, but with data gathered from billing APIs, the idle cost of a cluster can be determined. To ensure maximum efficiency of a cluster, idle costs should be minimized.
